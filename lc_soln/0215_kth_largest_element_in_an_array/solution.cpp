@@ -1,14 +1,18 @@
 class Solution {
 public:
     int findKthLargest(vector<int>& nums, int k) {
-        priority_queue<int, vector<int>, greater<int>> pq;
-        for (const auto& num : nums) {
-            pq.push(num);
-            if (pq.size() > k) {
-                pq.pop();
+        std::priority_queue<int, std::vector<int>, std::greater<int>> h;
+        for (int num : nums) {
+            if (h.size() == k) {
+                if (num > h.top()) {
+                    h.pop();
+                    h.push(num);
+                }
+            } else {
+                h.push(num);
             }
         }
-        return pq.top();
+        return h.top();
     }
 };
 
