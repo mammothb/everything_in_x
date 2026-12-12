@@ -1,4 +1,4 @@
 number = 230
-title = "Kth Smallest Integer in BST"
+title = "Kth Smallest Element in a BST"
 difficulty = "Medium"
 topics = ["Tree"]

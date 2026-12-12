@@ -15,7 +15,7 @@
 | 20. Valid Parentheses | Easy | String | cpp, cs, py, rs |
 | 21. Merge Two Sorted Lists | Easy | Linked List | cpp, cs, py, rs |
 | 22. Generate Parentheses | Medium | Backtracking | cpp, cs, py, rs |
-| 23. Merge K Sorted Linked Lists | Hard | Linked List, Heap | cpp, cs, py |
+| 23. Merge K Sorted Lists | Hard | Linked List, Heap | cpp, cs, py |
 | 25. Reverse Nodes in K-Group | Hard | Linked List | cpp, cs, py |
 | 33. Search in Rotated Sorted Array | Medium | Array, Binary Search | cpp, cs, py, rs |
 | 36. Valid Sudoku | Medium | Array | cpp, cs, py, rs |
@@ -31,9 +31,9 @@
 | 78. Subsets | Medium | Backtracking | cpp, cs, py, rs |
 | 79. Word Search | Medium | Backtracking | cpp, cs, py, rs |
 | 84. Largest Rectangle in Histogram | Hard | Array, Stack | cpp, cs, py, rs |
-| 90. Backtracking II | Medium | Backtracking | cpp, cs, py, rs |
-| 98. Valid Binary Search Tree | Medium | Tree | cpp, cs, py, rs |
-| 100. Same Binary Tree | Easy | Tree | cpp, cs, py, rs |
+| 90. Subsets II | Medium | Backtracking | cpp, cs, py, rs |
+| 98. Validate Binary Search Tree | Medium | Tree | cpp, cs, py, rs |
+| 100. Same Tree | Easy | Tree | cpp, cs, py, rs |
 | 102. Binary Tree Level Order Traversal | Medium | Tree | cpp, cs, py, rs |
 | 104. Maximum Depth of Binary Tree | Easy | Tree | cpp, cs, py, rs |
 | 105. Construct Binary Tree from Preorder and Inorder Traversal | Medium | Tree | cpp, cs, py, rs |
@@ -47,8 +47,8 @@
 | 128. Longest Consecutive Sequence | Medium | Array, Hash Table | cpp, cs, py, rs |
 | 131. Palindrome Partitioning | Medium | Backtracking | cpp, cs, py, rs |
 | 138. Copy List with Random Pointer | Medium | Linked List | cpp, cs, py |
-| 141. Linked List Cycle Detection | Easy | Linked List | cpp, cs, py, rs |
-| 143. Reorder Linked List | Medium | Linked List | cpp, py, rs |
+| 141. Linked List Cycle | Easy | Linked List | cpp, cs, py, rs |
+| 143. Reorder List | Medium | Linked List | cpp, py, rs |
 | 146. LRU Cache | Medium | Linked List, Hash Table | cpp, cs, py |
 | 150. Evaluate Reverse Polish Notation | Medium | Array, Math | cpp, cs, py, rs |
 | 152. Maximum Product Subarray | Medium | Array, Dynamic Programming | cpp, py, rs |
@@ -60,14 +60,14 @@
 | 206. Reverse Linked List | Easy | Linked List | cpp, cs, py, rs |
 | 208. Implement Trie (Prefix Tree) | Medium | Trie | cpp, cs, py, rs |
 | 209. Minimum Size Subarray Sum | Medium | Array | cpp, py, rs |
-| 211. Design Add and Search Word Data Structure | Medium | Trie | cpp, cs, py, rs |
+| 211. Design Add and Search Words Data Structure | Medium | Trie | cpp, cs, py, rs |
 | 212. Word Search II | Hard | Trie | cpp, cs, py, rs |
 | 215. Kth Largest Element in an Array | Medium | Array, Heap (Priority Queue) | cpp, cs, py, rs |
 | 217. Contains Duplicate | Easy | Array | cpp, cs, py, rs |
 | 226. Invert Binary Tree | Easy | Tree | cpp, cs, py, rs |
-| 230. Kth Smallest Integer in BST | Medium | Tree | cpp, cs, py, rs |
-| 235. Lowest Common Ancestor in Binary Search Tree | Medium | Tree | cpp, cs, py, rs |
-| 238. Products of Array Except Self | Medium | Array | cpp, cs, py, rs |
+| 230. Kth Smallest Element in a BST | Medium | Tree | cpp, cs, py, rs |
+| 235. Lowest Common Ancestor of a Binary Search Tree | Medium | Tree | cpp, cs, py, rs |
+| 238. Product of Array Except Self | Medium | Array | cpp, cs, py, rs |
 | 239. Sliding Window Maximum | Hard | Array, Sliding Window, Heap (Priority Queue) | cpp, cs, py, rs |
 | 242. Valid Anagram | Easy | Sting | cpp, cs, py, rs |
 | 271. Encode and Decode Strings | Medium | Array, String | cpp, cs, py, rs |

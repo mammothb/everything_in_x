@@ -1,4 +1,4 @@
 number = 23
-title = "Merge K Sorted Linked Lists"
+title = "Merge K Sorted Lists"
 difficulty = "Hard"
 topics = ["Linked List", "Heap"]
