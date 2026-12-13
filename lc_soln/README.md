@@ -62,6 +62,7 @@
 | 242. Valid Anagram | Easy | Sting | cpp, cs, py, rs |
 | 271. Encode and Decode Strings | Medium | Array, String | cpp, cs, py, rs |
 | 287. Find the Duplicate Number | Medium | Array | cpp, cs, py, rs |
+| 295. Find Median from Data Stream | Hard | Heap | cpp, cs, py, rs |
 | 297. Serialize and Deserialize Binary Tree | Hard | Tree | cpp, cs, py, rs |
 | 347. Top K Frequent Elements | Medium | Array, Hash Table, Sorting | cpp, cs, py, rs |
 | 355. Design Twitter | Medium | Heap | cpp, cs, py, rs |
