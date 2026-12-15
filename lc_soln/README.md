@@ -48,6 +48,7 @@
 | 153. Find Minimum in Rotated Sorted Array | Medium | Array, Binary Search | cpp, cs, py, rs |
 | 167. Two Sum II - Input Array Is Sorted | Medium | Array | cpp, cs, py, rs |
 | 199. Binary Tree Right Side View | Medium | Tree | cpp, cs, py, rs |
+| 200. Number of Islands | Medium | Graph | cpp, cs, py, rs |
 | 206. Reverse Linked List | Easy | Linked List | cpp, cs, py, rs |
 | 208. Implement Trie (Prefix Tree) | Medium | Trie | cpp, cs, py, rs |
 | 211. Design Add and Search Words Data Structure | Medium | Trie | cpp, cs, py, rs |
