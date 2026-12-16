@@ -72,6 +72,7 @@
 | 567. Permutation in String | Medium | Hash Table, Sliding Window | cpp, cs, py, rs |
 | 572. Subtree of Another Tree | Easy | Tree | cpp, cs, py, rs |
 | 621. Task Scheduler | Medium | Heap | cpp, cs, py, rs |
+| 695. Max Area of Island | Medium | Graph | cpp, cs, py, rs |
 | 703. Kth Largest Element in a Stream | Easy | Heap | cpp, cs, py, rs |
 | 704. Binary Search | Easy | Array, Binary Search | cpp, cs, py, rs |
 | 739. Daily Temperatures | Medium | Array, Stack | cpp, cs, py, rs |
