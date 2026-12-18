@@ -1,6 +1,7 @@
 # lc_soln
 | Name | Difficulty | Topics | Language |
 | ---- | ---------- | ------ | -------- |
+| 0. Islands and Treasure | Medium | Graph | cpp, cs, py, rs |
 | 1. Two Sum | Easy | Array, Hash Table | cpp, cs, py, rs |
 | 2. Add Two Numbers | Medium | Linked List | cpp, cs, py, rs |
 | 3. Longest Substring Without Repeating Characters | Medium | Hash Table, String | cpp, cs, py, rs |
