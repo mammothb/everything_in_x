@@ -82,5 +82,6 @@
 | 875. Koko Eating Bananas | Medium | Array, Binary Search | cpp, cs, py, rs |
 | 973. K Closest Points to Origin | Medium | Heap | cpp, cs, py, rs |
 | 981. Time Based Key-Value Store | Medium | Binary Search | cpp, cs, py, rs |
+| 994. Rotting Fruit | Medium | Graph | cpp, cs, py, rs |
 | 1046. Last Stone Weight | Easy | Heap | cpp, cs, py, rs |
 | 1448. Count Good Nodes in Binary Tree | Medium | Tree | cpp, cs, py, rs |
